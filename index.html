@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>CubeSMP — Economy SMP | Java &amp; Bedrock</title>
+  <meta name="description" content="CubeSMP is an economy SMP where you earn money, set homes, build bases and get rich. Join on Java at cubesmp.onplugged.host or on Bedrock with port 10491.">
+  <meta name="theme-color" content="#070505">
+  <meta property="og:title" content="CubeSMP — Economy SMP">
+  <meta property="og:description" content="Make money. Build a base. Get rich. Java: cubesmp.onplugged.host · Bedrock port: 10491.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cubesmp.run.place/">
+  <meta property="og:site_name" content="CubeSMP">
+  <meta property="og:image" content="https://cubesmp.run.place/assets/icon-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="CubeSMP cube logo">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://cubesmp.run.place/">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.mcsrvstat.us">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol>
+  </svg>
+
+  <header class="topbar" id="site-header">
+    <div class="wrap topbar-in">
+      <a class="logo" href="#top" aria-label="CubeSMP home">
+        <img src="assets/icon-128.webp" alt="" width="36" height="36">
+        <span class="logo-word">CUBE<span>SMP</span></span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <a href="#server">The server</a>
+        <a href="#economy">Economy &amp; spawn</a>
+        <a href="#join">How to join</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-discord" href="https://discord.gg/empX3x9zW" target="_blank" rel="noopener noreferrer">Discord<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in new tab)</span></a>
+      </nav>
+      <div class="topbar-right">
+        <a class="live-pill" id="status-chip" href="#status" data-state="checking" title="Server status">
+          <i class="dot" aria-hidden="true"></i><span id="status-chip-text">Checking…</span>
+        </a>
+        <button class="btn btn-orange btn-sm copy-btn" type="button" data-copy="cubesmp.onplugged.host" aria-label="Copy server IP">
+          <span class="copy-label">Copy IP</span>
+        </button>
+        <button class="burger" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-main">
+          <p class="kicker">
+            <span class="kicker-tag">New season</span>
+            <span>Economy SMP</span>
+            <span class="kicker-sep" aria-hidden="true">/</span>
+            <span>Java &amp; Bedrock</span>
+          </p>
+          <h1 id="hero-title">Make money.<br>Build a base.<br><span class="fire">Get rich.</span></h1>
+          <p class="hero-text">CubeSMP is an economy SMP. You join, you earn, you set your homes, you build your base, and you try to end up richer than everyone else. That is the whole idea.</p>
+
+          <div class="ip-box">
+            <div class="ip-row">
+              <span class="ip-prompt" aria-hidden="true">&gt;_</span>
+              <code class="ip-addr">cubesmp.onplugged.host</code>
+              <button class="btn btn-orange copy-btn ip-copy" type="button" data-copy="cubesmp.onplugged.host">
+                <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span class="copy-label">Copy IP</span>
+              </button>
+            </div>
+            <div class="ip-foot">
+              <span class="ip-bedrock"><b>Bedrock?</b> Same address, port <code>10491</code></span>
+              <button class="mini-copy copy-btn" type="button" data-copy="10491" data-toast="Copied the Bedrock port: 10491." aria-label="Copy Bedrock port">
+                <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span class="copy-label">Copy port</span>
+              </button>
+            </div>
+            <a class="ip-foot ip-discord" href="https://discord.gg/empX3x9zW" target="_blank" rel="noopener noreferrer">
+              <span class="ip-bedrock"><b>Discord</b> Join the community</span>
+              <span class="mini-join">discord.gg/empX3x9zW <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+              <span class="sr-only"> (opens in new tab)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="icon-stage">
+            <div class="stage-ring" aria-hidden="true"></div>
+            <img class="hero-icon" src="assets/icon-512.webp" alt="CubeSMP cube logo" width="512" height="512">
+            <span class="sticker sticker-1" aria-hidden="true">New season</span>
+            <span class="sticker sticker-2" aria-hidden="true">EU server</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-set">
+          <span>Earn money</span><i>✦</i><span>Set homes</span><i>✦</i><span>Build bases</span><i>✦</i><span>Get rich</span><i>✦</i><span>Beautiful spawn</span><i>✦</i><span>Solid economy</span><i>✦</i><span>New season</span><i>✦</i>
+        </div>
+        <div class="ticker-set">
+          <span>Earn money</span><i>✦</i><span>Set homes</span><i>✦</i><span>Build bases</span><i>✦</i><span>Get rich</span><i>✦</i><span>Beautiful spawn</span><i>✦</i><span>Solid economy</span><i>✦</i><span>New season</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- THE DEAL -->
+    <section class="section" id="server" aria-labelledby="server-title">
+      <div class="wrap server-grid">
+        <div class="server-head">
+          <p class="label"><span>01</span> The deal</p>
+          <h2 id="server-title">What you<br>actually<br><span class="outline">do here</span></h2>
+          <p class="section-lead">No essays to read. Jump in and start stacking.</p>
+        </div>
+
+        <ol class="deal-list">
+          <li class="deal-item">
+            <span class="deal-num" aria-hidden="true">01</span>
+            <div class="deal-body">
+              <h3>Earn money</h3>
+              <p>Play the server and stack your balance. Every coin gets you closer to the top.</p>
+            </div>
+          </li>
+          <li class="deal-item">
+            <span class="deal-num" aria-hidden="true">02</span>
+            <div class="deal-body">
+              <h3>Set your homes</h3>
+              <p>Found a spot you like? Set your home and come back to it whenever you want.</p>
+            </div>
+          </li>
+          <li class="deal-item">
+            <span class="deal-num" aria-hidden="true">03</span>
+            <div class="deal-body">
+              <h3>Build your base</h3>
+              <p>Pick your corner of the map and build something worth showing off.</p>
+            </div>
+          </li>
+          <li class="deal-item">
+            <span class="deal-num" aria-hidden="true">04</span>
+            <div class="deal-body">
+              <h3>Get rich</h3>
+              <p>This is the point. Go as big as you can and enjoy the climb.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ECONOMY + SPAWN (PAPER) -->
+    <section class="paper" id="economy" aria-labelledby="economy-title">
+      <div class="wrap">
+        <p class="label label-dark"><span>02</span> What we do well</p>
+
+        <div class="paper-block">
+          <div class="paper-left">
+            <h2 id="economy-title">A <mark>good economy.</mark><br>No nonsense.</h2>
+          </div>
+          <div class="paper-right">
+            <p class="paper-lead">A bad economy ruins the whole server. Ours is in a good place: earning feels worth it, and there is always a reason to keep going.</p>
+            <p>Start with nothing, grow at your own pace and see where you end up. That is the fun of it.</p>
+          </div>
+        </div>
+
+        <div class="paper-block paper-spawn">
+          <div class="paper-left">
+            <p class="label label-dark small"><span>Spawn</span></p>
+            <h3 class="paper-h3">And the spawn?<br><mark class="mark-red">It is a looker.</mark></h3>
+          </div>
+          <div class="paper-right">
+            <p class="paper-lead">Our spawn is one of the prettiest places on the server. Take a lap, grab a few screenshots, then head out and make your fortune.</p>
+            <p>It is the first thing you see when you join. Not a bad first impression.</p>
+          </div>
+          <div class="badge-wrap" aria-hidden="true">
+            <svg class="round-badge" viewBox="0 0 140 140">
+              <defs>
+                <path id="badgeCircle" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/>
+              </defs>
+              <circle cx="70" cy="70" r="68" fill="#0a0706"/>
+              <circle cx="70" cy="70" r="24" fill="none" stroke="#ff8a1a" stroke-width="2"/>
+              <text class="badge-text"><textPath href="#badgeCircle" startOffset="0" textLength="322" lengthAdjust="spacing">BEAUTIFUL SPAWN • GO SEE IT • </textPath></text>
+              <text x="70" y="80" text-anchor="middle" class="badge-star">★</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO JOIN -->
+    <section class="section" id="join" aria-labelledby="join-title">
+      <div class="wrap">
+        <div class="join-head">
+          <div>
+            <p class="label"><span>03</span> How to join</p>
+            <h2 id="join-title">In the game<br>in a minute.</h2>
+          </div>
+          <p class="section-lead">Java and Bedrock both get you into CubeSMP. Pick yours, follow the steps, and you are in.</p>
+        </div>
+
+        <div class="tickets">
+          <article class="ticket">
+            <div class="ticket-top">
+              <h3>Java Edition</h3>
+              <span>PC · Mac · Linux</span>
+            </div>
+            <ol class="ticket-steps">
+              <li><span class="n" aria-hidden="true">1</span><p>Open <strong>Minecraft: Java Edition</strong>.</p></li>
+              <li><span class="n" aria-hidden="true">2</span><p>Click <strong>Multiplayer</strong>, then <strong>Add Server</strong>.</p></li>
+              <li><span class="n" aria-hidden="true">3</span><p>Paste the server address below.</p></li>
+              <li><span class="n" aria-hidden="true">4</span><p>Click <strong>Done</strong>, then <strong>Join Server</strong>.</p></li>
+            </ol>
+            <div class="ticket-addr">
+              <div class="addr-line">
+                <div>
+                  <span class="lbl">Server address</span>
+                  <code>cubesmp.onplugged.host</code>
+                </div>
+                <button class="btn btn-orange btn-sm copy-btn" type="button" data-copy="cubesmp.onplugged.host" data-toast="Copied the Java server address." aria-label="Copy Java server address">
+                  <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
+            </div>
+            <p class="ticket-note">No port needed on Java. The address is all you need.</p>
+          </article>
+
+          <article class="ticket">
+            <div class="ticket-top">
+              <h3>Bedrock Edition</h3>
+              <span>Windows · Mobile</span>
+            </div>
+            <ol class="ticket-steps">
+              <li><span class="n" aria-hidden="true">1</span><p>Open <strong>Minecraft: Bedrock Edition</strong>.</p></li>
+              <li><span class="n" aria-hidden="true">2</span><p>Go to <strong>Play</strong>, then the <strong>Servers</strong> tab.</p></li>
+              <li><span class="n" aria-hidden="true">3</span><p>Click <strong>Add Server</strong> and enter the details below.</p></li>
+              <li><span class="n" aria-hidden="true">4</span><p>Save the server, then press <strong>Play</strong>.</p></li>
+            </ol>
+            <div class="ticket-addr">
+              <div class="addr-line">
+                <div>
+                  <span class="lbl">Server address</span>
+                  <code>cubesmp.onplugged.host</code>
+                </div>
+                <button class="btn btn-orange btn-sm copy-btn" type="button" data-copy="cubesmp.onplugged.host" data-toast="Copied the Bedrock server address. Port: 10491." aria-label="Copy Bedrock server address">
+                  <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
+              <div class="addr-line port">
+                <div>
+                  <span class="lbl">Port</span>
+                  <code>10491</code>
+                </div>
+                <button class="btn btn-orange btn-sm copy-btn" type="button" data-copy="10491" data-toast="Copied the Bedrock port: 10491." aria-label="Copy Bedrock port">
+                  <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  <span class="copy-label">Copy</span>
+                </button>
+              </div>
+            </div>
+            <p class="ticket-note">Bedrock needs port 10491 along with the address.</p>
+          </article>
+        </div>
+
+        <div class="status-panel" id="status" role="region" aria-label="Live server status">
+          <div class="stat">
+            <span class="stat-label">Status</span>
+            <span class="stat-value" id="stat-status"><i class="dot" aria-hidden="true"></i>Checking…</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Players online</span>
+            <span class="stat-value" id="stat-players">—</span>
+            <span class="stat-note" id="stat-players-note"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Java version</span>
+            <span class="stat-value" id="stat-version">—</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Bedrock port</span>
+            <span class="stat-value">10491</span>
+          </div>
+        </div>
+        <p class="status-source">Live data from mcsrvstat.us. It refreshes each time you open the page.</p>
+
+        <div class="discord-strip">
+          <div class="discord-info">
+            <span class="discord-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-discord"/></svg>
+            </span>
+            <div>
+              <h3>Stuck? Ask in our Discord.</h3>
+              <p>Chat with other players, ask a question and get help getting started.</p>
+            </div>
+          </div>
+          <a class="btn btn-orange discord-btn" href="https://discord.gg/empX3x9zW" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-discord"/></svg>
+            Join the Discord<span class="sr-only"> (opens in new tab)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="faq-head">
+          <p class="label"><span>04</span> FAQ</p>
+          <h2 id="faq-title">Good<br>questions.</h2>
+          <p class="section-lead">Short answers before you spawn in.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" name="faq" open>
+            <summary>What is CubeSMP?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">CubeSMP is an economy SMP in the spirit of servers like DonutSMP. You earn money, set your homes, build bases and chase one goal: becoming the richest player on the server.</div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>How do I join on Java Edition?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">Open Minecraft: Java Edition, click Multiplayer, then Add Server. Enter <code>cubesmp.onplugged.host</code> as the server address and join. You do not need a port on Java.</div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>How do I join on Bedrock Edition?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">Open Minecraft: Bedrock Edition, go to Play, then Servers, and click Add Server. Enter <code>cubesmp.onplugged.host</code> as the address and <code>10491</code> as the port. Save the server, then press Play.</div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Do I need a different address for Bedrock?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">No. Use <code>cubesmp.onplugged.host</code> as the server address and add <code>10491</code> as the port. Java players use the address on its own.</div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>What can I do on CubeSMP?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">Earn money, set your homes, build your base and get rich. You can also walk around our spawn, which is one of the prettiest places on the server.</div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Is there a Discord server?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">Yes. Join the CubeSMP Discord to chat with other players and ask questions: <a href="https://discord.gg/empX3x9zW" target="_blank" rel="noopener noreferrer">discord.gg/empX3x9zW<span class="sr-only"> (opens in new tab)</span></a>.</div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary>Is the economy good?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer">Yes. Our economy is in a good place: it is built to be fun from your first coins to your first fortune, so there is always a reason to keep earning.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" aria-labelledby="cta-title">
+      <span class="cta-sticker" aria-hidden="true">New season</span>
+      <img class="cta-icon" src="assets/icon-512.webp" alt="" width="210" height="210" aria-hidden="true">
+      <div class="wrap cta-in">
+        <p class="cta-kicker">CubeSMP · Economy SMP · Java &amp; Bedrock</p>
+        <h2 id="cta-title">Come get rich.</h2>
+        <p class="cta-text">Copy the IP, hop in and start your climb. Your base, your home and your first million are waiting.</p>
+        <div class="cta-ip">
+          <div class="cta-ip-row">
+            <code>cubesmp.onplugged.host</code>
+            <button class="btn btn-orange copy-btn" type="button" data-copy="cubesmp.onplugged.host">
+              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span class="copy-label">Copy IP</span>
+            </button>
+          </div>
+          <p class="cta-bedrock">Bedrock? Same address, port <code>10491</code>.</p>
+        </div>
+        <a class="btn cta-discord-btn" href="https://discord.gg/empX3x9zW" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-discord"/></svg>
+          Join the Discord<span class="sr-only"> (opens in new tab)</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="CubeSMP home">
+          <img src="assets/icon-128.webp" alt="" width="36" height="36">
+          <span class="logo-word">CUBE<span>SMP</span></span>
+        </a>
+        <p>Economy SMP. Java and Bedrock. One goal: get rich.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="#server">The server</a>
+        <a href="#economy">Economy &amp; spawn</a>
+        <a href="#join">How to join</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <p class="mono">Java — <code>cubesmp.onplugged.host</code></p>
+        <p class="mono">Bedrock — <code>cubesmp.onplugged.host</code> · port <code class="hot">10491</code></p>
+        <p class="mono">Discord — <a href="https://discord.gg/empX3x9zW" target="_blank" rel="noopener noreferrer">discord.gg/empX3x9zW<span class="sr-only"> (opens in new tab)</span></a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 CubeSMP. All rights reserved.</span>
+      <span>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+    <span id="toast-text"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

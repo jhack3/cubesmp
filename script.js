@@ -20,16 +20,20 @@
     burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     nav.classList.toggle('open', open);
   };
+  const closeNav = () => {
+    if (nav.contains(document.activeElement)) burger.focus();
+    setNav(false);
+  };
   burger.addEventListener('click', () => {
     setNav(burger.getAttribute('aria-expanded') !== 'true');
   });
-  $$('a', nav).forEach((a) => a.addEventListener('click', () => setNav(false)));
+  $$('a', nav).forEach((a) => a.addEventListener('click', closeNav));
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') setNav(false);
+    if (e.key === 'Escape') closeNav();
   });
   document.addEventListener('click', (e) => {
     if (!nav.classList.contains('open')) return;
-    if (!nav.contains(e.target) && !burger.contains(e.target)) setNav(false);
+    if (!nav.contains(e.target) && !burger.contains(e.target)) closeNav();
   });
 
   /* ---------- Copy to clipboard ---------- */

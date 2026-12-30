@@ -50,8 +50,8 @@ body{
 }
 
 @media (pointer:fine){
-  html{cursor:url("assets/cursor.png") 16 16,auto}
-  a,button,summary{cursor:url("assets/cursor.png") 16 16,pointer}
+  html{cursor:url("assets/cursor.png?v=2") 16 16,auto}
+  a,button,summary{cursor:url("assets/cursor.png?v=2") 16 16,pointer}
 }
 
 ::selection{background:var(--orange);color:#1a0f05}
